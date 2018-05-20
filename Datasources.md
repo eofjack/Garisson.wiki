@@ -1,8 +1,10 @@
-In order to aggregate data sources in a uniform-searchable format, we'd have to create our own copy of the CVE database. Having our own db accomplishes 3 things. 
-A) Uniformity when searching.
-B) Not having to fetch data for every search. 
-C) Organize the database to key on asset instead of CVE-Number, so we can search on asset to find all related CVEs.
+### Data Sources
+This module's intent is to create a uniform method of fetching and parsing data. Should be implemented in way of lambdas and interfaces. 
 
+In order to aggregate data sources in a uniform-searchable format, we'd have to create our own copy of the CVE database. Having our own db accomplishes 3 things.  
+A) Uniformity when searching.  
+B) Not having to fetch data for every search.   
+C) Organize the database to key on asset instead of CVE-Number, so we can search on asset to find all related CVEs.  
 
 
 
