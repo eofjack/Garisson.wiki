@@ -1,3 +1,5 @@
+AWS - Larger market share, more mature. competitive pricing. Job skills transfer better. 
+
 AWS - DynmoDB  
 * 10 minute overview - https://www.youtube.com/watch?v=2mVR_Qgx_RU  
 * documentation - https://aws.amazon.com/documentation/dynamodb/  
