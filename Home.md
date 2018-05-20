@@ -1,4 +1,9 @@
-* In order to aggregate data sources in a uniform-searchable format, we'd have to create our own copy of the CVE database. 
+In order to aggregate data sources in a uniform-searchable format, we'd have to create our own copy of the CVE database. Having our own db accomplishes 3 things. 
+A) Uniformity when searching.
+B) Not having to fetch data for every search. 
+C) Organize the database to key on asset instead of CVE-Number, so we can search on asset to find all related CVEs.
+
+
 
 
 * Downloading/Fetch --- Custom per source  
@@ -21,20 +26,4 @@
 
 
 
-* Parse through CVEs 
-* 	- Foreach CVE
-* 		- Does object have key for vendor? -> Grab
-* 			-Does object have key for product? -> Grab
-* 				- Does object have key for version? -> Grab
-* 				= no - Assign to all versions, sub-flag stating it may be inaccurate. 
-* 			= no? no - flag
-* 		= no? - Flag
-* 		- Insert into risk db. 
-* 		
-* 		
-* Database - Intention. Mapping Products -> CVES		
-* 		
-* 		
-* 	
-* 		
-* 		
+					
