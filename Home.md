@@ -3,6 +3,7 @@ AWS - DynmoDB
 * documentation - https://aws.amazon.com/documentation/dynamodb/  
 * pricing - https://aws.amazon.com/dynamodb/pricing/  
 * the DynmoDB Python API setup http://boto3.readthedocs.io/en/latest/guide/quickstart.html  
+* aws configure set region us-east-2 --- must be in same region
 
 
 pycharm - python IDE - https://www.jetbrains.com/pycharm/
