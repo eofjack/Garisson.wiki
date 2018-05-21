@@ -1,3 +1,6 @@
+2018 CVE data: 
+   Incomplete data: 1276/3822 
+
 AWS - Larger market share, more mature. competitive pricing. Job skills transfer better. 
 
 AWS - DynmoDB  
