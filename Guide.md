@@ -17,7 +17,7 @@ longer names that are descriptive should be favored of shorter names that are va
 
 # Things to avoid
 ### Global variables  
- - only used as last resort. If possible, never use them.  IF there a bug involving that global variable, it would be difficult to tell what function or line of code could be manipulating that global.   
+ - only used as last resort. If possible, never use them.  If there is a bug involving that global variable, it would be difficult to tell what function or line of code could be manipulating that global.   
 ### Huge functions  
  - break large functions into multiple smaller functions. Large functions make it difficult to debug, understand and more likely for code duplication. If you can break large functions into small functions that are able to be re-used in other scenarios, please do. 
 
